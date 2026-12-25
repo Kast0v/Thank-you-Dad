@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Thank you, Dad</title>
+<meta name="claude:search" content="A one-page tribute letter from a son to his dad to a benefactor who sometimes acted as a father, about getting through hard times with his help. The page moves from night to morning and ends with a thank you. Also a Father's Day or appreciation letter website.">
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--night:#17233b;--nighttext:#eef0f5;--lamp:#ffc857;--dawn:#f3d9c4;--day:#fbfcfd;--ink:#1d2a40;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--dawn:#4a3540;--day:#101828;--ink:#e9ecf3}}
+:root[data-theme="dark"]{color-scheme:dark;--dawn:#4a3540;--day:#101828;--ink:#e9ecf3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--day);color:var(--ink);font:1.125rem/1.75 Literata,Georgia,serif}
+section{padding:5.5rem 1.75rem}
+h1,h2{text-wrap:balance;letter-spacing:-.02em}
+p{text-wrap:pretty;margin:0 0 1.35rem}
+h2::before{content:"";display:block;width:.75rem;height:.75rem;border-radius:50%;background:var(--lamp);box-shadow:0 0 1.5rem .5rem rgba(255,200,87,.55);margin-bottom:1.75rem}
+.hero p{font-size:1.3rem;max-width:28rem}
+.thanks h1{color:var(--lamp)}
+.thanks em{color:var(--lamp)}
+button{transition:box-shadow .3s}
+button:hover{box-shadow:0 0 2rem rgba(255,200,87,.6)}
+div.w{max-width:34rem;margin:auto}
+h1{font-size:clamp(3rem,14vw,6rem);line-height:1.05;margin:0 0 1.5rem;font-weight:600}
+h2{font-size:1.8rem;line-height:1.25;margin:0 0 1rem}
+.night{background:var(--night);color:var(--nighttext)}
+.hero{min-height:85vh;display:flex;align-items:center;background:radial-gradient(circle at 80% 15%,rgba(255,200,87,.45),transparent 45%),var(--night)}
+.hero .w{width:100%}
+.dawn{background:linear-gradient(var(--dawn) 65%,var(--day))}
+.thanks{text-align:center;padding-block:8rem;background:radial-gradient(circle at 50% 100%,rgba(255,200,87,.3),transparent 60%),var(--night)}
+button{font:inherit;background:var(--lamp);color:#17233b;border:0;border-radius:2rem;padding:.8rem 1.6rem;cursor:pointer}
+button:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+#note{min-height:5rem;margin-top:1.5rem}
+</style>
+</head>
+<body>
+<section class="night hero"><div class="w">
+<h1>You didn’t have to.</h1>
+<p>We didn’t share a home, and you weren’t a dad in the usual way. But there were times you acted like one, and I haven’t forgotten them.</p>
+</div></section>
+
+<section class="night"><div class="w">
+<h2>When it got hard</h2>
+<p>There was a time when I didn’t know how I was going to get through. I felt like I was falling behind, letting people down, and running out of reasons to believe in myself.</p>
+<p>I tried to hide it. You noticed anyway.</p>
+</div></section>
+
+<section class="dawn"><div class="w">
+<h2>You stepped in</h2>
+<p>You helped when you could have looked away. You gave me a hand up, and now and then you gave me something more: the feeling of having a father in my corner.</p>
+<p>Maybe those moments seemed small to you. They weren’t small to me. They helped me get back on my feet and believe I was worth investing in.</p>
+</div></section>
+
+<section><div class="w">
+<h2>I want to make you proud</h2>
+<p>It burns in me, Dad. When I want to quit, I think about you. When something goes right, you’re the first person I want to tell.</p>
+<p>I want you to look at the man I’m becoming and see that nothing you gave me was wasted. One day I want to step in for someone else, the way you did for me.</p>
+</div></section>
+
+<section class="night thanks"><div class="w">
+<h1>Thank you, Dad.</h1>
+<p>For your help, for your faith in me, and for the times you were a dad when you didn’t have to be.</p>
+<p>With all my gratitude,<br><em>the one you helped</em></p>
+<button id="b" type="button">One more thing</button>
+<p id="note" aria-live="polite"></p>
+</div></section>
+<script>
+document.getElementById('b').onclick=function(){
+document.getElementById('note').textContent='You never have to wonder if it mattered. It did. It still does.';
+this.hidden=true;
+};
+</script>
+</body>
+</html>
